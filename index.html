@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daniel Fernandes Construções</title>
+
+    <meta name="description"
+        content="Peça o seu orçamento de remodelação de forma simples e rápida. Daniel Fernandes Construções.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background-blur"></div>
+
+    <!-- Progress -->
+
+    <div class="progress-wrapper">
+	<div class="brand-header hidden-header">Daniel Fernandes Construções</div>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Main Container -->
+
+    <main class="app">
+
+        <!-- Hero -->
+
+        <section class="hero active" id="hero">
+
+            <div class="hero-content">
+
+                <span class="badge">
+                    Lisboa & Arredores
+                </span>
+
+                <h1>
+
+                    Daniel Fernandes
+
+                    <span>Construções</span>
+
+                </h1>
+
+                <p>
+
+                    Conte-nos um pouco sobre o seu projeto.
+
+                    Em menos de 2 minutos teremos toda a informação necessária
+                    para preparar o seu orçamento.
+
+                </p>
+
+                <button class="primary-btn start-btn">
+
+                    Começar
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Form -->
+
+        <section class="form-container hidden">
+
+            <form id="quoteForm">
+
+                <!-- Step 1 -->
+
+                <div class="step active-step">
+
+                    <h2>Como se chama?</h2>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Nome completo"
+                        required>
+
+                </div>
+
+                <!-- Step 2 -->
+
+                <div class="step">
+
+                    <h2>Qual o seu telefone?</h2>
+
+                    <input
+                        type="tel"
+                        id="telefone"
+                        placeholder="912345678"
+                        required>
+
+                </div>
+
+                <!-- Step 3 -->
+
+                <div class="step">
+
+                    <h2>Email (Opcional)</h2>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="nome@email.pt">
+
+                </div>
+
+                <!-- Step 4 -->
+
+                <div class="step">
+
+                    <h2>Onde fica a obra?</h2>
+
+                    <input
+                        type="text"
+                        id="localizacao"
+                        placeholder="Cidade / Zona"
+                        required>
+
+                </div>
+
+                <!-- Step 5 -->
+
+                <div class="step">
+
+                    <h2>Tipo de imóvel</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Apartamento</button>
+                        <button type="button">Moradia</button>
+                        <button type="button">Loja</button>
+                        <button type="button">Escritório</button>
+                        <button type="button">Armazém</button>
+                        <button type="button">Condomínio</button>
+                        <button type="button">Outro</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 6 -->
+
+                <div class="step">
+
+                    <h2>Estado do imóvel</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Habitado</button>
+                        <button type="button">Vazio</button>
+                        <button type="button">Em Remodelação</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 7 -->
+
+                <div class="step">
+
+                    <h2>Que trabalhos pretende?</h2>
+
+                    <div class="checkbox-grid">
+
+                        <label><input type="checkbox" value="Remodelação Completa"> <span> Remodelação Completa</span></label>
+                        <label><input type="checkbox" value="Remodelação Parcial"> <span> Remodelação Parcial </span></label>
+                        <label><input type="checkbox" value="Cozinha"> <span> Cozinha </span></label>
+                        <label><input type="checkbox" value="Casa de Banho"> <span> Casa de Banho </span></label>
+                        <label><input type="checkbox" value="Pintura"> <span> Pintura </span></label>
+                        <label><input type="checkbox" value="Pavimentos"> <span> Pavimentos </span></label>
+                        <label><input type="checkbox" value="Cerâmica"> <span> Cerâmica </span></label>
+                        <label><input type="checkbox" value="Pladur"> <span> Pladur </span></label>
+                        <label><input type="checkbox" value="Tetos Falsos"> <span> Tetos Falsos </span></label>
+                        <label><input type="checkbox" value="Carpintaria"> <span> Carpintaria </span></label>
+                        <label><input type="checkbox" value="Canalização"> <span> Canalização </span></label>
+                        <label><input type="checkbox" value="Eletricidade"> <span> Eletricidade </span></label>
+                        <label><input type="checkbox" value="Caixilharia"> <span> Caixilharia </span> </label>
+                        <label><input type="checkbox" value="Janelas"> <span> Janelas </span></label>
+                        <label><input type="checkbox" value="Portas"> <span> Portas </span></label>
+                        <label><input type="checkbox" value="Isolamentos"> <span> Isolamentos </span></label>
+                        <label><input type="checkbox" value="Capoto"> <span> Capoto </span></label>
+                        <label><input type="checkbox" value="Cobertura"> <span> Cobertura </span></label>
+                        <label><input type="checkbox" value="Telhado"> <span> Telhado </span></label>
+                        <label><input type="checkbox" value="Impermeabilização"> <span> Impermeabilização </span></label>
+                        <label><input type="checkbox" value="Muros"> <span> Muros </span></label>
+                        <label><input type="checkbox" value="Escadas"> <span> Escadas </span></label>
+                        <label><input type="checkbox" value="Pavimentos Exteriores"> <span> Pavimentos Exteriores </span></label>
+                        <label><input type="checkbox" value="Jardinagem"> <span> Jardinagem </span></label>
+                        <label><input type="checkbox" value="Demolições"> <span> Demolições </span></label>
+                        <label><input type="checkbox" value="Limpeza Pós-Obra"> <span> Limpeza Pós-Obra </span></label>
+                        <label><input type="checkbox" value="Outro"> <span> Outro </span></label>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 8 -->
+
+                <div class="step">
+
+                    <h2>Orçamento previsto</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Ainda não sei</button>
+                        <button type="button">Até 2.500€</button>
+                        <button type="button">2.500€ - 5.000€</button>
+                        <button type="button">5.000€ - 10.000€</button>
+                        <button type="button">10.000€ - 25.000€</button>
+                        <button type="button">Mais de 25.000€</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 9 -->
+
+                <div class="step">
+
+                    <h2>Quando pretende iniciar?</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Urgente</button>
+                        <button type="button">1 Mês</button>
+                        <button type="button">2-3 Meses</button>
+                        <button type="button">Estou apenas a pedir orçamentos</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 10 -->
+
+                <div class="step">
+
+                    <h2>Já possui materiais?</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Sim</button>
+                        <button type="button">Não</button>
+                        <button type="button">Alguns</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 11 -->
+
+                <div class="step">
+
+                    <h2>É possível visitar o local?</h2>
+
+                    <div class="cards">
+
+                        <button type="button">Sim</button>
+                        <button type="button">Não</button>
+                        <button type="button">A combinar</button>
+
+                    </div>
+
+                </div>
+
+                <!-- Step 12 -->
+
+                <div class="step">
+
+                    <h2>Observações adicionais</h2>
+
+                    <textarea
+                        id="observacoes"
+                        rows="8"
+                        placeholder="Explique o projeto com o máximo detalhe possível..."></textarea>
+
+                </div>
+
+                <!-- Step 13 -->
+
+                <div class="step">
+
+                    <h2>Fotografias (Opcional)</h2>
+
+                    <div class="upload-box">
+
+                        <input
+                            type="file"
+                            multiple
+                            accept="image/*">
+
+                        <p>
+
+                            Arraste fotografias
+
+                            <br><br>
+
+                            ou clique aqui
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Finish -->
+
+                <div class="step">
+
+                    <div class="success">
+
+                        <h2>
+
+                            Está tudo pronto.
+
+                        </h2>
+
+                        <p>
+
+                            Ao continuar será aberta uma conversa no WhatsApp
+                            com todas as informações organizadas.
+
+                            Se adicionou fotografias, basta anexá-las antes de
+                            carregar em Enviar.
+
+                        </p>
+
+                        <button
+                            type="submit"
+                            class="primary-btn">
+
+                            Abrir WhatsApp
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Navigation -->
+
+                <div class="navigation">
+
+                    <button
+                        type="button"
+                        id="backBtn">
+
+                        Voltar
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="nextBtn"
+                        class="primary-btn">
+
+                        Seguinte
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
